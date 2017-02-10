@@ -1,6 +1,7 @@
 # Introduction
 This page will walk you through setting up the development tools used to create this application.
-Development was done on an instance of Ubuntu 16.10 run on VirtualBox 5.1, but the instructions should work in any linux environment.
+Initial development was done on an instance of Ubuntu 16.10 run on VirtualBox 5.1, but the instructions should work in any linux environment.
+
 *note:* Windows may eventually cooperate with this tool stack well enough for development, but at the time of this writing Windows hosts could not properly run it.
 
 ### Checking installed tools
@@ -33,12 +34,8 @@ curl -L https://github.com/docker/compose/releases/download/1.11.1/docker-compos
 chmod +x /usr/local/bin/docker-compose
 ```
 
-#### node
+#### node and npm
 ```bash
-sudo apt-get install git -y
-```
-
-#### npm
-```bash
-sudo apt-get install git -y
+curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -
+sudo apt-get install -y nodejs
 ```

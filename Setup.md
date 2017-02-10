@@ -15,13 +15,17 @@ docker-compose -v # Developed on:  docker-compose version 1.11.0, build 6de1806
 ```
 
 ### Getting the latest versions
+Before you run the following commands, ensure your system is up to date by running:
+```bash
+sudo apt-get update && sudo apt-get upgrade -y
+```
+
 #### git
 ```bash
 sudo apt-get install git -y
 ```
 #### docker
 ```bash
-sudo -i
 wget -qO- https://get.docker.com/ | sh
 ```
 To run docker commands without needing to use `sudo` you need to run: `sudo usermod -aG docker $USER` after docker finishes installing.

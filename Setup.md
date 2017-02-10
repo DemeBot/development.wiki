@@ -2,7 +2,7 @@
 This page will walk you through setting up the development tools used to create this application.
 Initial development was done on an instance of Ubuntu 16.10 run on VirtualBox 5.1, but the instructions should work in any linux environment.
 
-*note:* Windows may eventually cooperate with this tool stack well enough for development, but at the time of this writing Windows hosts could not properly run it.
+*note:* Windows may eventually cooperate with this tool stack well enough for development, but at the time of this writing Windows hosts could not reliably run it.
 
 ### Checking installed tools
 To check if you have the required tools installed run the following commands:

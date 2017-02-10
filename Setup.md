@@ -42,7 +42,13 @@ exit
 #### node and npm
 ```bash
 curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -
-sudo apt-get install -y nodejs
+sudo apt-get install -y nodejs npm
+```
+
+If `node -v` gives you an old version you can update by running:
+```bash
+sudo npm install -g n
+sudo -u $USER n latest
 ```
 
 #### All as one command

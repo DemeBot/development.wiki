@@ -14,8 +14,8 @@ docker -v # Developed on: Docker version 1.13.1, build 092cba3
 docker-compose -v # Developed on:  docker-compose version 1.11.0, build 6de1806
 ```
 
-### Getting the latest versions
-Before you run the following commands, ensure your system is up to date by running:
+### Getting the latest versions of pre-installed softwares
+Before you run the main installation commands, ensure your system is up to date by running:
 ```bash
 sudo apt-get update && sudo apt-get upgrade -y
 ```
@@ -53,6 +53,7 @@ sudo -u $USER n latest
 
 #### All as one command
 ```bash
+sudo apt-get update && sudo apt-get upgrade -y
 sudo apt-get install git -y
 wget -qO- https://get.docker.com/ | sh
 sudo -i
